@@ -13,16 +13,17 @@ This repository contains a containerized PySpark application that reads a sales 
 ### Prerequisites
 - Docker installed on your machine.
 
-### Step 1: Build the Docker Image
-Navigate to the root project directory and build the container:
-```bash
-docker build -t assign17-app .
-```
+### After cloning this repo:
+    ### Step 1: Build the Docker Image
+        Navigate to the root project directory and build the container:
+        ```bash
+        docker build -t assign17-app .
+        ```
 
-### Step 2: Run the Application
-```bash
-docker run --rm -it -p 8080:8080 -v $(pwd):/workspace assign17-app
-```
+    ### Step 2: Run the Application
+        ```bash
+        docker run --rm -it -p 8080:8080 -v $(pwd):/workspace assign17-app
+        ```
 
-### Step 3: After running the app.ipynb file , cell by cell :
-high_sales_output- folder will be visible and in that there will be a csv file of partition-0 ,that is your output
+    ### Step 3: After running the app.ipynb file , cell by cell :
+        high_sales_output- folder will be visible and in that there will be a csv file of partition-0 ,that is your output
